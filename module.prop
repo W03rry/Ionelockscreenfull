@@ -1,0 +1,6 @@
+id=liquidglass_ios26_a26
+name=Liquid Glass iOS 26 companion (KernelSU scaffold)
+version=0.1.0
+versionCode=1
+author=LiquidGlass
+description=Optional KernelSU packaging scaffold. LSPosed hooks are delivered in the APK.
